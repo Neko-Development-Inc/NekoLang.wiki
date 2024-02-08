@@ -13,17 +13,17 @@ link:./instructions[Instructions]
 ====
 link:./instruction-0-NOP[0 NOP]
 
-link:./1-POP[1 POP]
+link:./instruction-1-POP[1 POP]
 
-link:./2-POP_N[2 POP_N]
+link:./instruction-2-POP_N[2 POP_N]
 
-link:./3-DUP[3 DUP]
+link:./instruction-3-DUP[3 DUP]
 
-link:./4-DUP_2[4 DUP_2]
+link:./instruction-4-DUP_2[4 DUP_2]
 
-link:./5-DUP_3[5 DUP_3]
+link:./instruction-5-DUP_3[5 DUP_3]
 
-link:./6-DUP_N[6 DUP_N]
+link:./instruction-6-DUP_N[6 DUP_N]
 
-link:./7-DUP_ALL[7 DUP_ALL]
+link:./instruction-7-DUP_ALL[7 DUP_ALL]
 ====
