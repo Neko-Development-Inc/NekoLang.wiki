@@ -45,7 +45,7 @@
 ***
 
 [[1000 LABEL]] - label, a specific point in an instruction-set
-* < id > - Number/String
+* < id > - Number / [String](Type-‐-String)
    
 [[1001 RETURN]] - return from function
 
