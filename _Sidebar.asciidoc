@@ -1,6 +1,6 @@
 = Hello!
 
-link:./home[NekoLang]
+link:./home[Home]
 
 link:./install[Installation]
 
