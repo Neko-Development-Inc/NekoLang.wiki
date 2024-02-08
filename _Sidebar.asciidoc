@@ -8,7 +8,7 @@ link:./usage[Usage]
 
 link:./instructions[Instructions]
 
-.Instructions
+.Instructions list
 [%collapsible]
 ====
 link:./instruction-0-NOP[0 NOP]
