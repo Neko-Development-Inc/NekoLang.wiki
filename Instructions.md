@@ -1,6 +1,6 @@
 ***
 
-[[0 NOP]] - do nothing  
+[0 NOP](instruction-0-NOP) - do nothing  
 
 [[1 POP]] - pop last element from Stack  
 
