@@ -11,19 +11,19 @@ link:./instructions[Instructions]
 .Instructions
 [%collapsible]
 ====
-link:./0_NOP[0 NOP]
+link:./0-NOP[0 NOP]
 
-link:./1_POP[1 POP]
+link:./1-POP[1 POP]
 
-link:./2_POP_N[2 POP_N]
+link:./2-POP_N[2 POP_N]
 
-link:./3_DUP[3 DUP]
+link:./3-DUP[3 DUP]
 
-link:./4_DUP_2[4 DUP_2]
+link:./4-DUP_2[4 DUP_2]
 
-link:./5_DUP_3[5 DUP_3]
+link:./5-DUP_3[5 DUP_3]
 
-link:./6_DUP_N[6 DUP_N]
+link:./6-DUP_N[6 DUP_N]
 
-link:./7_DUP_ALL[7 DUP_ALL]
+link:./7-DUP_ALL[7 DUP_ALL]
 ====
