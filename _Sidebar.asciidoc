@@ -11,7 +11,7 @@ link:./instructions[Instructions]
 .Instructions
 [%collapsible]
 ====
-link:./0-NOP[0 NOP]
+link:./instruction-0-NOP[0 NOP]
 
 link:./1-POP[1 POP]
 
