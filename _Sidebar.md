@@ -1,0 +1,55 @@
+***
+
+[[0 NOP]] - do nothing  
+
+[[1 POP]] - pop last element from Stack  
+
+[[2 POP_N]] - pop last **N** elements from Stack  
+* < **N** > - Number  
+
+***
+
+[[3 DUP]] - duplicate the last element on the Stack  
+
+[[4 DUP_2]] - duplicate the last 2 elements on the Stack  
+
+[[5 DUP_3]] - duplicate the last 3 elements on the Stack  
+
+[[6 DUP_N]] - duplicate the last N elements on the Stack  
+* < N > - Number  
+
+[[7 DUP_ALL]] - duplicate all the elements on the Stack  
+
+***
+
+[[8 NDUP]] - duplicate the last element on the Stack, N times  
+* < N >  - Number of times to duplicate  
+   
+[[9 NDUP_2]] - duplicate the last 2 elements on the Stack, N times  
+* < N > - Number of times to duplicate  
+   
+[[10 NDUP_3]] - duplicate the last 3 elements on the Stack, N times  
+* < N > - Number of times to duplicate  
+   
+[[11 NDUP_N]] - duplicate the last N elements on the Stack, N times  
+* < N1 > - Number of elements from the stack to duplicate  
+* < N2 > - Number of times to duplicate  
+   
+[[12 NDUP_ALL]] - duplicate all the elements on the Stack, N times  
+* < N > - Number of times to duplicate  
+
+***
+
+[[20 CS]] - clear the stack
+
+***
+
+[[1000 LABEL]] - label, a specific point in an instruction-set
+* < id > - Number/String
+   
+[[1001 RETURN]] - return from function
+
+[[1002 JUMP]] - jump to label instruction
+* < id > - Label id (Number/String)
+
+***
