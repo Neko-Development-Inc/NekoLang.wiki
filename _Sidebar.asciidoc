@@ -26,4 +26,22 @@ link:./instruction-5-DUP_3[5 DUP_3]
 link:./instruction-6-DUP_N[6 DUP_N]
 
 link:./instruction-7-DUP_ALL[7 DUP_ALL]
+
+link:./instruction-8-NDUP[8 NDUP]
+
+link:./instruction-9-NDUP_2[9 NDUP_2]
+
+link:./instruction-10-NDUP_3[10 NDUP_3]
+
+link:./instruction-11-NDUP_N[11 NDUP_N]
+
+link:./instruction-12-NDUP_ALL[12 NDUP_ALL]
+
+link:./instruction-20-CS[20 CS]
+
+link:./instruction-1000-LABEL[1000 LABEL]
+
+link:./instruction-1001-RETURN[1001 RETURN]
+
+link:./instruction-1002-JUMP[1002 JUMP]
 ====
