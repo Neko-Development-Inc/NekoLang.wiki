@@ -3,7 +3,7 @@ This will DUP (aka duplicate) the last element (the top/the right-most/the last 
 Stack before:
 ${[\space\color{#947cdd}A\space\color{white}, \space\color{#947cdd}B\color{white}\space]}$
 
-DUP
+NDUP_2
 
 Stack after:
 ${[\space\color{#947cdd}A\space\color{white}, \space\color{#947cdd}B\color{white}\space,\space\color{#947cdd}B\space\color{white}, \space\color{#947cdd}B\color{white}\space]}$
