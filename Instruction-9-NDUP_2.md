@@ -22,7 +22,7 @@ ${[\space\color{#947cdd}C\color{white}\space, \space\color{#947cdd}D\color{white
 
 In the example above, since **N** was **2**, this happens in order:
 - Stack: `[ A, B, C, D ]`
-- **pop()**:
+- **pop(2)**:
 	- `D`
 	- `C`
 - Stack: `[ A ]`
