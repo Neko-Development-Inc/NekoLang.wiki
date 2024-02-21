@@ -5,7 +5,7 @@ Example N: ${\space\color{#947cdd}2\color{white}\space}$
 Stack before:
 ${[\space\color{#947cdd}A\space\color{white}, \space\color{#947cdd}B\color{white}\space, \space\color{#947cdd}C\color{white}\space, \space\color{#947cdd}D\color{white}\space]}$
 
-DUP_N <2>
+DUP_N < ${\space\color{#947cdd}2\color{white}\space}$ >
 
 Stack after:
 ${[\space\color{#947cdd}A\space\color{white}, \space\color{#947cdd}B\color{white}\space, \space\color{#947cdd}C\color{white}\space, \space\color{#947cdd}D\color{white}\space, \space\color{#947cdd}C\color{white}\space, \space\color{#947cdd}D\color{white}\space]}$
