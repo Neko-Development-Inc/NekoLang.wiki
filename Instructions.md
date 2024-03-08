@@ -156,7 +156,7 @@
 [5003 REPEAT_LL_N](instruction-5003-REPEAT_LL_N) - repeat the instructions within two labels, N times
    - < L1 > - Label id #1 (Number/String)
    - < L2 > - Label id #2 (Number/String)
-   - < N > - Number of instructions to repeat
+   - < N > - Number of times to repeat
 
 <br/>
 
