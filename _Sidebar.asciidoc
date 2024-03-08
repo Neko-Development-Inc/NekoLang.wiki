@@ -17,6 +17,8 @@ link:./instruction-1-POP[1 POP]
 
 link:./instruction-2-POP_N[2 POP_N]
 
+
+
 link:./instruction-3-DUP[3 DUP]
 
 link:./instruction-4-DUP_2[4 DUP_2]
@@ -26,6 +28,8 @@ link:./instruction-5-DUP_3[5 DUP_3]
 link:./instruction-6-DUP_N[6 DUP_N]
 
 link:./instruction-7-DUP_ALL[7 DUP_ALL]
+
+
 
 link:./instruction-8-NDUP[8 NDUP]
 
@@ -37,11 +41,53 @@ link:./instruction-11-NDUP_N[11 NDUP_N]
 
 link:./instruction-12-NDUP_ALL[12 NDUP_ALL]
 
+
+
 link:./instruction-20-CS[20 CS]
+
+
 
 link:./instruction-1000-LABEL[1000 LABEL]
 
 link:./instruction-1001-RETURN[1001 RETURN]
 
 link:./instruction-1002-JUMP[1002 JUMP]
+
+
+
+link:./instruction-2000-CREATE[2000 CREATE]
+
+link:./instruction-2001-TYPE[2001 TYPE]
+
+link:./instruction-2002-CALL[2002 CALL]
+
+
+
+link:./instruction-3000-NUMBER[3000 NUMBER]
+
+link:./instruction-3001-STRING[3001 STRING]
+
+link:./instruction-3002-BOOL[3002 BOOL]
+
+
+
+link:./instruction-4000-CONCAT[4000 CONCAT]
+
+link:./instruction-4001-CONCAT_N[4000 CONCAT_N]
+
+link:./instruction-4002-CONCAT_ALL[4002 CONCAT_ALL]
+
+
+
+link:./instruction-5000-REPEAT[5000 REPEAT]
+
+link:./instruction-5001-REPEAT_N[5001 REPEAT_N]
+
+link:./instruction-5002-REPEAT_LL[5002 REPEAT_LL]
+
+link:./instruction-5003-REPEAT_LL_N[5003 REPEAT_LL_N]
+
+link:./instruction-5004-NREPEAT[5004 NREPEAT]
+
+link:./instruction-5005-NREPEAT_N[5004 NREPEAT_N]
 ====
