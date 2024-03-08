@@ -1,11 +1,11 @@
 ## Welcome to NekoLang - a cat-ish programming language  
 
-[Installation](install)
+1. [Installation](install)
 
 <br/>
 
-[Usage](usage)
+2. [Usage](usage)
 
 <br/>
 
-[Instructions list](instructions)
+3. [Instructions list](instructions)
