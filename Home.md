@@ -1,6 +1,4 @@
-## Welcome to NekoLang - a cat-ish programming language
-
-<br/><br/>
+## Welcome to NekoLang - a cat-ish programming language  
 
 [Installation](install)
 
