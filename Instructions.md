@@ -9,7 +9,9 @@
 [2 POP_N](instruction-2-POP_N) - pop last **N** elements from Stack  
    - < **N** > - Number  
 
-<br/><br/><br/>
+<br/>
+<br/>
+<br/>
 
 [3 DUP](instruction-3-DUP) - duplicate the last element on the Stack  
 
@@ -30,7 +32,9 @@
 
 [7 DUP_ALL](instruction-7-DUP_ALL) - duplicate all the elements on the Stack  
 
-<br/><br/><br/>
+<br/>
+<br/>
+<br/>
 
 [8 NDUP](instruction-8-NDUP) - duplicate the last element on the Stack, N times  
    - < N >  - Number of times to duplicate  
@@ -56,11 +60,15 @@
 [12 NDUP_ALL](instruction-12-NDUP_ALL) - duplicate all the elements on the Stack, N times  
    - < N > - Number of times to duplicate  
   
-<br/><br/><br/>
+<br/>
+<br/>
+<br/>
 
 [20 CS](instruction-20-CS) - clear the stack
 
-<br/><br/><br/>
+<br/>
+<br/>
+<br/>
 
 [1000 LABEL](instruction-1000-LABEL) - label, a specific point in an instruction-set
    - < id > - Number/String
@@ -74,7 +82,9 @@
 [1002 JUMP](instruction-1002-JUMP) - jump to label instruction
    - < id > - Label id (Number/String)
 
-<br/><br/><br/>
+<br/>
+<br/>
+<br/>
 
 [2000 CREATE](instruction-2000-CREATE) - create a new instance of a Box
    - < TYPE > - Type (Type/String)
@@ -109,7 +119,9 @@
 [3002 BOOL](instruction-3002-BOOL) - create a new bool instance
    - < B / N / S > - Bool (Bool/Number/String)
 
-<br/><br/><br/>
+<br/>
+<br/>
+<br/>
 
 [4000 CONCAT](instruction-4000-CONCAT) - concat the last 2 elements on the stack into one string
 
@@ -122,7 +134,9 @@
 
 [4002 CONCAT_ALL](instruction-4002-CONCAT_ALL) - concat all the elements on the stack into one string
 
-<br/><br/><br/>
+<br/>
+<br/>
+<br/>
 
 [5000 REPEAT](instruction-5000-REPEAT) - repeat the previous/next instruction, once
 
@@ -155,3 +169,26 @@
    - < N1 > - Number of instructions to repeat
    - < N2 > - Number of times to repeat
 
+<br/>
+<br/>
+<br/>
+
+[10000 OUT](instruction-10000-OUT) - print last stack element to stdout  
+   - < B >- Bool -- force flush or not (optional)
+
+<br/>
+
+[10001 OUT_ALL](instruction-10001-OUT_ALL) - prints stack elements to stdout  
+   - < B >- Bool -- force flush or not (optional)
+
+<br/>
+
+[10010 ERR](instruction-10010-ERR) - print last stack element to stderr  
+   - < B >- Bool -- force flush or not (optional)
+
+<br/>
+
+[10011 ERR_ALL](instruction-10011-ERR_ALL) - prints all stack elements to stderr  
+   - < B >- Bool -- force flush or not (optional)
+
+<br/>
