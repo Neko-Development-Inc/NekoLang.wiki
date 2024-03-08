@@ -90,4 +90,14 @@ link:./instruction-5003-REPEAT_LL_N[5003 REPEAT_LL_N]
 link:./instruction-5004-NREPEAT[5004 NREPEAT]
 
 link:./instruction-5005-NREPEAT_N[5004 NREPEAT_N]
+
+
+
+link:./instruction-10000-OUT[10000 OUT]
+
+link:./instruction-10001-OUT_ALL[10001 OUT_ALL]
+
+link:./instruction-10010-ERR[10010 ERR]
+
+link:./instruction-10011-ERR_ALL[10011 ERR_ALL]
 ====
