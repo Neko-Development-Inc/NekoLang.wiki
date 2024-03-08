@@ -174,21 +174,21 @@
 <br/>
 
 [10000 OUT](instruction-10000-OUT) - print last stack element to stdout  
-   - < B >- Bool -- force flush or not (optional)
+   - < B > - Bool -- force flush or not (optional)
 
 <br/>
 
 [10001 OUT_ALL](instruction-10001-OUT_ALL) - prints stack elements to stdout  
-   - < B >- Bool -- force flush or not (optional)
+   - < B > - Bool -- force flush or not (optional)
 
 <br/>
 
 [10010 ERR](instruction-10010-ERR) - print last stack element to stderr  
-   - < B >- Bool -- force flush or not (optional)
+   - < B > - Bool -- force flush or not (optional)
 
 <br/>
 
 [10011 ERR_ALL](instruction-10011-ERR_ALL) - prints all stack elements to stderr  
-   - < B >- Bool -- force flush or not (optional)
+   - < B > - Bool -- force flush or not (optional)
 
 <br/>
