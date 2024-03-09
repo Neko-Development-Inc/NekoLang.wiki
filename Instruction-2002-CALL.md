@@ -23,7 +23,7 @@ Example (pseudo code):
 < box a/b/c/Box1 >.<
 	< fun test1 >w<
 		print('a')
-		test2() // <- here, we call test2, with 0 arguments, acpr=true
+		test2() // <- here, we call test2, with 0 arguments, apcr=true
 		print('c')
 	>
 	< fun test2 >u< // <- this is the called function
