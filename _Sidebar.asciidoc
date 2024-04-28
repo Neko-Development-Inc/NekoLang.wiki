@@ -43,6 +43,12 @@ link:./instruction-12-NDUP_ALL[12 NDUP_ALL]
 
 
 
+link:./instruction-13-REV_N[13 REV_N]
+
+link:./instruction-14-REV_ALL[14 REV_ALL]
+
+
+
 link:./instruction-20-CS[20 CS]
 
 
